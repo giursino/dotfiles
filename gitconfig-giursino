@@ -1,0 +1,5 @@
+# Identita' per i repository personali (remoto github.com/giursino/...).
+# Inclusa da gitconfig con includeIf "hasconfig:remote.*.url:..." (Git >= 2.36).
+[user]
+  name = Giuseppe Ursino
+  email = giursino@gmail.com

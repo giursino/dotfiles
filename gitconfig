@@ -19,3 +19,7 @@
   required = true
   clean = git-lfs clean -- %f
   smudge = git-lfs smudge -- %f
+[includeIf "hasconfig:remote.*.url:git@github.com:giursino/**"]
+	path = ~/.dotfiles/gitconfig-giursino
+[includeIf "hasconfig:remote.*.url:https://github.com/giursino/**"]
+	path = ~/.dotfiles/gitconfig-giursino
